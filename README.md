@@ -41,13 +41,13 @@ The project calculates:
 ## Project Screenshots
 
 ### 1. Dataset Overview
-![Dataset](screenshots/dataset.png)
+![Dataset](dataset.png)
 
 ### 2. Protocol Analysis
-![Protocol Analysis](screenshots/analysis.png)
+![Protocol Analysis](analysis.png)
 
 ### 3. Network Traffic Visualization
-![Protocol Chart](screenshots/protocol_chart.png)
+![Protocol Chart](protocol_chart.png)
 
 ## Dataset
 The project currently uses a small synthetic dataset created for learning and experimentation.
