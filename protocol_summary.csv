@@ -1,0 +1,4 @@
+protocol,total_records,average_packets,total_bytes
+ICMP,2,3.5,350
+TCP,5,23.6,15350
+UDP,3,11.333333333333334,3600
