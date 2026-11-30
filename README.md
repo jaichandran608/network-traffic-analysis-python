@@ -38,6 +38,17 @@ The project calculates:
 - Protocol-wise traffic distribution
 - Protocol-wise statistical summaries
 
+## Project Screenshots
+
+### 1. Dataset Overview
+![Dataset](screenshots/dataset.png)
+
+### 2. Protocol Analysis
+![Protocol Analysis](screenshots/analysis.png)
+
+### 3. Network Traffic Visualization
+![Protocol Chart](screenshots/protocol_chart.png)
+
 ## Dataset
 The project currently uses a small synthetic dataset created for learning and experimentation.
 
