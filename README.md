@@ -1,43 +1,63 @@
 # Network Traffic Analysis Using Python
 
-## About
-A beginner-friendly cybersecurity project that analyses network traffic data using Python and Pandas.
+## About the Project
+A beginner-friendly cybersecurity project that analyses network traffic data using Python, Pandas, NumPy, and Matplotlib.
+
+This project explores network protocols, calculates traffic statistics, and visualizes network traffic patterns using a synthetic dataset.
 
 ## Objectives
-- Explore network traffic records.
-- Analyse TCP, UDP and ICMP protocols.
+- Analyse TCP, UDP, and ICMP protocols.
 - Calculate packet and byte statistics.
-- Identify records above a selected packet-count threshold.
-- Visualise network traffic patterns.
+- Understand network traffic distributions.
+- Identify records exceeding a selected packet-count threshold.
+- Generate statistical summaries and visualizations.
 
-## Technologies
+## Technologies Used
 - Python
 - Pandas
+- NumPy
 - Matplotlib
 - Google Colab
 
-## Project Files
-- `network_traffic_analysis.py` – Main analysis program.
-- `network_traffic_sample.csv` – Synthetic practice dataset.
-- `analysis_report.txt` – Basic statistical report.
-
-## How to Run
-1. Install Python and Pandas.
-2. Keep the CSV file in the same folder as the Python script.
-3. Run:
-
-```bash
-python network_traffic_analysis.py
+## Project Structure
+```text
+network-traffic-analysis-python/
+│
+├── network_traffic_sample.csv
+├── network_traffic_analysis.py
+├── analysis_report.txt
+├── protocol_summary.csv
+└── README.md
 ```
 
+## Key Analysis
+The project calculates:
+- Total traffic records
+- Average packet count
+- Total bytes transferred
+- Protocol-wise traffic distribution
+- Protocol-wise statistical summaries
+
 ## Dataset
-This project currently uses synthetic data created for learning purposes. It does not represent real network activity.
+The project currently uses a small synthetic dataset created for learning and experimentation.
+
+**Note:** This dataset does not represent real network activity and is not suitable for validating intrusion detection systems.
+
+## How to Run
+
+1. Clone the repository.
+2. Install the required libraries:
+   `pip install pandas numpy matplotlib`
+3. Run the Python program:
+   `python network_traffic_analysis.py`
 
 ## Future Improvements
-- Analyse public cybersecurity datasets.
-- Add advanced visualisations.
-- Explore statistical anomaly detection.
-- Document experimental results.
+- Explore publicly available cybersecurity datasets.
+- Implement statistical anomaly detection.
+- Add more advanced visualizations.
+- Compare traffic patterns across datasets.
 
 ## Author
 Jaichandran P.
+
+GitHub: https://github.com/jaichandran608
