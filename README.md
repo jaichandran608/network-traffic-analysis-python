@@ -19,16 +19,21 @@ This project explores network protocols, calculates traffic statistics, and visu
 - Matplotlib
 - Google Colab
 
-## Project Structure
-```text
 network-traffic-analysis-python/
 │
-├── network_traffic_sample.csv
+├── .gitignore
+├── LICENSE
+├── README.md
+├── requirements.txt
+│
 ├── network_traffic_analysis.py
-├── analysis_report.txt
+├── network_traffic_sample.csv
 ├── protocol_summary.csv
-└── README.md
-```
+├── analysis_report.txt
+│
+├── dataset.png
+├── analysis.png
+└── protocol_chart.png
 
 ## Key Analysis
 The project calculates:
