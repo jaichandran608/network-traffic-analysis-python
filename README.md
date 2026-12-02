@@ -62,11 +62,31 @@ The project currently uses a small synthetic dataset created for learning and ex
 3. Run the Python program:
    `python network_traffic_analysis.py`
 
+## Conclusion
+
+This project demonstrates basic network traffic analysis using Python, Pandas, and Matplotlib.
+
+The analysis includes:
+- Total network traffic records and bytes.
+- Average packet count.
+- Protocol distribution (TCP, UDP, ICMP).
+- Identification of records with more than 25 packets.
+- Protocol-wise summary exported to CSV.
+- Automatic protocol distribution chart generation.
+
+## Limitations
+
+- The project uses a small synthetic dataset.
+- The analysis does not use live network traffic.
+- The threshold of 25 packets is an example, not a validated security rule.
+- This project is for learning data analysis and does not function as a real intrusion detection system.
+
 ## Future Improvements
-- Explore publicly available cybersecurity datasets.
-- Implement statistical anomaly detection.
-- Add more advanced visualizations.
-- Compare traffic patterns across datasets.
+
+- Analyze larger datasets.
+- Explore real, authorized network traffic datasets.
+- Add more data visualizations.
+- Explore basic anomaly detection techniques.
 
 ## Author
 Jaichandran P.
