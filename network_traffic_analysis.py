@@ -1,4 +1,4 @@
-
+import matplotlib.pyplot as plt
 import pandas as pd
 
 df = pd.read_csv("network_traffic_sample.csv")
@@ -24,7 +24,22 @@ summary = df.groupby("protocol").agg(
     total_bytes=("bytes", "sum")
 )
 
-summary.to_csv("protocol_summary.csv")
+summary.to_csv("protocol_summary.csv", index=False)
+
+protocol_counts = df["protocol"].value_counts()
+
+plt.figure(figsize=(8, 5))
+protocol_counts.plot(kind="bar")
+
+plt.title("Network Traffic Protocol Distribution")
+plt.xlabel("Protocol")
+plt.ylabel("Number of Records")
+plt.xticks(rotation=0)
+
+plt.tight_layout()
+plt.savefig("protocol_chart.png")
+
+print("\nProtocol chart saved successfully!")
 
 print("\nProtocol Summary:")
 print(summary)
